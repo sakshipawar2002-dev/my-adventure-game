@@ -1,0 +1,177 @@
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: #080d19;
+  color: white;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.game-container {
+  width: min(100%, 1050px);
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+h1 {
+  font-size: 27px;
+  letter-spacing: 4px;
+}
+
+h1 span {
+  color: #69d9ff;
+}
+
+.topbar p {
+  color: #8795ac;
+  margin-top: 6px;
+  font-size: 13px;
+}
+
+.stats {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  text-align: right;
+  font-size: 12px;
+  color: #9caec5;
+}
+
+.stats b {
+  color: #69d9ff;
+}
+
+#status {
+  color: #b7c7dd;
+}
+
+.game-area {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid #28415c;
+  border-radius: 12px;
+  background: #101d32;
+  box-shadow: 0 15px 60px #0008;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.message,
+.win-screen {
+  position: absolute;
+  inset: 0;
+  background: #050a15d9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.message-card {
+  max-width: 440px;
+}
+
+.eyebrow {
+  color: #69d9ff;
+  font-size: 11px;
+  letter-spacing: 4px;
+  margin-bottom: 17px;
+}
+
+.message-card h2 {
+  font-size: clamp(30px, 5vw, 48px);
+  letter-spacing: 3px;
+  line-height: 1.15;
+  margin-bottom: 16px;
+}
+
+.message-card > p:not(.eyebrow) {
+  color: #aab9ce;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+button {
+  padding: 14px 25px;
+  border: 0;
+  border-radius: 6px;
+  background: #54c9f2;
+  color: #06121e;
+  font-weight: bold;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: .2s;
+}
+
+button:hover {
+  background: #a1eaff;
+  transform: translateY(-2px);
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
+  color: #92a4bc;
+  font-size: 12px;
+  margin-top: 17px;
+}
+
+.controls b {
+  color: #69d9ff;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 8px;
+  }
+
+  .topbar {
+    align-items: flex-start;
+  }
+
+  h1 {
+    font-size: 19px;
+    letter-spacing: 2px;
+  }
+
+  .stats {
+    font-size: 10px;
+  }
+
+  .controls {
+    gap: 12px;
+    font-size: 10px;
+  }
+}
+
+      
+
+      
